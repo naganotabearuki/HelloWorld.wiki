@@ -4,4 +4,5 @@ Welcome to the HelloWorld wiki!
 >お世話になっております。
 >
 >>連絡いただいた件ですが承知しました
+[google](http://www.google.com)
 
